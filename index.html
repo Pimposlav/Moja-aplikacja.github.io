@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechGear Shop | Sklep JS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>TechGear Shop</h1>
+    <p>Nowoczesne akcesoria w Twoim zasięgu</p>
+</header>
+
+<div class="container">
+    <section>
+        <h2>Dostępne Produkty</h2>
+        <div id="products-list" class="products-grid">
+            </div>
+    </section>
+
+    <aside class="cart-container">
+        <h2>Twój Koszyk</h2>
+        <div id="cart-items-list">
+            </div>
+        
+        <div class="cart-summary">
+            <p>Suma produktów: <span id="items-count">0</span></p>
+            <p class="total-price">Razem: <span id="total-cost">0.00</span> PLN</p>
+            <button id="clear-cart" class="remove-btn-full">Wyczyść koszyk</button>
+        </div>
+    </aside>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
